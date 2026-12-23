@@ -1,0 +1,10 @@
+{
+  "name": "fast-verify",
+  "description": "Makes slow Python checks, backtests and parameter sweeps finish sooner, and proves the answer did not change.",
+  "version": "1.0.0",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/fast-verify",
+  "repository": "https://github.com/hamzaalisayeed-eng/fast-verify",
+  "license": "MIT",
+  "keywords": ["python", "performance", "backtesting", "caching", "profiling", "verification"]
+}

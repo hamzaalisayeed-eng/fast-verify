@@ -1,0 +1,12 @@
+{
+  "name": "fast-verify",
+  "description": "Speeds up slow Python checks without changing their results.",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "plugins": [
+    {
+      "name": "fast-verify",
+      "source": "./",
+      "description": "Makes slow Python checks, backtests and parameter sweeps finish sooner, and proves the answer did not change."
+    }
+  ]
+}

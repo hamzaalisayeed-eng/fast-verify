@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.fastverify/
+.venv/
+examples/backtest_demo/prices.npy
