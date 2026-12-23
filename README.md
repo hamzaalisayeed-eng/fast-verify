@@ -194,7 +194,7 @@ These are good at what they aim for, and informed this one.
 - The profiler covers the main thread, not child processes, and slows small Python calls, so shares are approximate.
 - Watching for undeclared inputs is a safety net, not a sandbox, and does not see inside child processes your check starts. Workers run your code with your permissions.
 - Up to about half a second of finished results can be lost in a hard kill, plus tasks in progress.
-- Developed on Windows 11. The included GitHub workflow runs the tests on Windows, macOS and Linux with Python 3.9 and 3.14.
+- Developed on Windows 11. The included GitHub workflow is set up to run the tests on Windows, macOS and Linux with Python 3.9 and 3.14. So far they have passed on Windows only; macOS and Linux runs are pending.
 
 ## Development
 
